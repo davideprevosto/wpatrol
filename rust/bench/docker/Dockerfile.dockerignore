@@ -1,0 +1,8 @@
+# The build context is the repository root: send only what the Go build
+# needs (not the corpus nor the download cache).
+*
+!Makefile
+!go.mod
+!go.sum
+!cmd/
+!internal/

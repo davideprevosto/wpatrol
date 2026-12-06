@@ -1,0 +1,42 @@
+# Benchmark configuration (b): core integrity only (core.go).
+# Every other check is excluded on every site with skip: /corpus, a
+# directory above every site, matches them all (internal/checks/skip.go).
+server_name: bench
+level: max
+state_dir: /state/run
+discovery:
+  roots: [/corpus]
+notify:
+  update_check: false
+  summary: off
+skip:
+  - check: uploads-php
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: content-malware
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: plugin-integrity
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: outdated
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: sensitive-files
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: permissions
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: hardening
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: admin-users
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: database
+    sites: [/corpus]
+    reason: benchmark (b)
+  - check: db-health
+    sites: [/corpus]
+    reason: benchmark (b)

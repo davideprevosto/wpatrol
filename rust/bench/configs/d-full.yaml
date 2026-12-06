@@ -1,0 +1,11 @@
+# Benchmark configuration (d): a full scan at level max, for context. Every
+# check of `wpatrol scan` runs; known vulnerabilities (no Wordfence key) and
+# http (off by default) are not part of a default scan.
+server_name: bench
+level: max
+state_dir: /state/run
+discovery:
+  roots: [/corpus]
+notify:
+  update_check: false
+  summary: off

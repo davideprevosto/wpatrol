@@ -1,0 +1,48 @@
+# Benchmark configuration (0), an addition to the issue: no check runs, so
+# the time is the fixed cost under every configuration (start-up, reading
+# the configuration, discovery of the 50 sites, the per-site preparation of
+# permissions and hardening, JSON output).
+# Every check is excluded on every site with skip: /corpus, a directory
+# above every site, matches them all (internal/checks/skip.go).
+server_name: bench
+level: max
+state_dir: /state/run
+discovery:
+  roots: [/corpus]
+notify:
+  update_check: false
+  summary: off
+skip:
+  - check: core-integrity
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: uploads-php
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: content-malware
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: plugin-integrity
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: outdated
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: sensitive-files
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: permissions
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: hardening
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: admin-users
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: database
+    sites: [/corpus]
+    reason: benchmark (0)
+  - check: db-health
+    sites: [/corpus]
+    reason: benchmark (0)
