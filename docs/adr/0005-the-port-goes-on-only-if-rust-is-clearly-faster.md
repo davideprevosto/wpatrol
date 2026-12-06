@@ -18,7 +18,7 @@ Proposed on 2026-12-06; the maintainer sets the thresholds before the numbers ex
 2. **What is measured**: the Go binary against a minimal plain-Rust prototype of the hot checks (malware and PHP content signatures, core integrity), on the same corpus, inside a Linux container on the same machine, native architecture only. The framework of ADR 0002 is irrelevant to these code paths and is not used.
 3. **Same work, proven**: the prototype applies the same file selection rules (extensions, size caps, excluded directories) and the same patterns as Go, and must report the same matches on the corpus; otherwise the numbers are not comparable and are not used.
 4. **Measures**: wall time (median of 10 runs, warm and cold page cache), CPU time, peak memory; for the whole hot-check run and for each check alone.
-5. **Thresholds (proposed, to be confirmed by the maintainer before the runs):**
+5. **Thresholds, confirmed by the maintainer on 2026-12-06, before any measurement:**
    - **go on** if the Rust prototype is at least **2×** faster in median wall time on the warm-cache whole run, with equal findings;
    - **maintainer decides** between **1.3×** and 2×, weighing memory and the other results;
    - **stop** below 1.3×: the port is closed, the issues of the other epics are closed as not planned, and `feature/rust` stays as a record.
