@@ -22,7 +22,7 @@ Issues live on `davideprevosto/wpatrol` (the `origin` remote). Use the `gh` CLI;
 | `adr` | Writes or changes an ADR |
 | `parity` | Parity test harness and fixtures |
 | `port` | Ports Go code to Rust |
-| `area:<name>` | The contract area (prefix in lower case: `area:scan`, `area:wpdb`, …) |
+| `area:<name>` | The contract area: the contract file name without `.md` (`area:scan`, `area:malware`, …) |
 | `ready-for-agent` | Fully specified, blockers closed: an agent may start |
 | `blocked` | Waiting on the issues listed under "Blocked by" |
 | `needs-human` | Needs a decision or an action of the maintainer |

@@ -47,3 +47,4 @@ The title states the decision ("Rust code lives in rust/ next to the Go code"), 
 | [0002](0002-laravel-rust-chosen-after-a-fit-spike.md) | Laravel Rust is the framework if a spike proves it fits a static, server-less CLI | proposed |
 | [0003](0003-behavioural-contracts-are-numbered-rules-enforced-by-tests.md) | Behavioural contracts are numbered rules, each enforced by a test that carries its ID | accepted |
 | [0004](0004-every-task-is-a-github-issue-worked-by-agents.md) | Every task is a self-contained GitHub issue, grouped in epics and worked by agents | accepted |
+| [0005](0005-the-port-goes-on-only-if-rust-is-clearly-faster.md) | The port goes on only if Rust is clearly faster on real checks | proposed |
