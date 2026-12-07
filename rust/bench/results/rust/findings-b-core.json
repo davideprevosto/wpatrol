@@ -1,0 +1,40 @@
+{
+  "errors": [],
+  "findings": [
+    {
+      "check": "core-integrity",
+      "message": "core file is missing",
+      "path": "/corpus/fixtures/hacked/wp-admin/about.php",
+      "severity": "medium",
+      "site": "/corpus/fixtures/hacked"
+    },
+    {
+      "check": "core-integrity",
+      "message": "PHP file not part of WordPress found in a core directory",
+      "path": "/corpus/fixtures/hacked/wp-includes/css/class-wp-cache-helper.php",
+      "severity": "high",
+      "site": "/corpus/fixtures/hacked"
+    },
+    {
+      "check": "core-integrity",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "path": "/corpus/fixtures/hacked/wp-includes/js/jquery/jquery.min.js",
+      "severity": "high",
+      "site": "/corpus/fixtures/hacked"
+    },
+    {
+      "check": "core-integrity",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "path": "/corpus/fixtures/hacked/wp-includes/load.php",
+      "severity": "critical",
+      "site": "/corpus/fixtures/hacked"
+    },
+    {
+      "check": "core-integrity",
+      "message": "PHP file not part of WordPress found in the core root",
+      "path": "/corpus/fixtures/hacked/wp-xmlrpc-lite.php",
+      "severity": "medium",
+      "site": "/corpus/fixtures/hacked"
+    }
+  ]
+}
