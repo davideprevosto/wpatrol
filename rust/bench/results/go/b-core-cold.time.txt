@@ -1,0 +1,72 @@
+Command exited with non-zero status 1
+	Command being timed: "wpatrol --color never scan --config /bench/configs/b-core.yaml --json"
+	User time (seconds): 7.07
+	System time (seconds): 1.78
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 30888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 58715
+	Voluntary context switches: 30087
+	Involuntary context switches: 3130
+	Swaps: 0
+	File system inputs: 9894976
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Command exited with non-zero status 1
+	Command being timed: "wpatrol --color never scan --config /bench/configs/b-core.yaml --json"
+	User time (seconds): 7.34
+	System time (seconds): 1.62
+	Percent of CPU this job got: 115%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 34444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7
+	Minor (reclaiming a frame) page faults: 56211
+	Voluntary context switches: 29431
+	Involuntary context switches: 2907
+	Swaps: 0
+	File system inputs: 9900552
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Command exited with non-zero status 1
+	Command being timed: "wpatrol --color never scan --config /bench/configs/b-core.yaml --json"
+	User time (seconds): 7.34
+	System time (seconds): 1.74
+	Percent of CPU this job got: 115%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 31944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 60935
+	Voluntary context switches: 30203
+	Involuntary context switches: 3316
+	Swaps: 0
+	File system inputs: 9894976
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

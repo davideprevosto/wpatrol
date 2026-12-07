@@ -1,0 +1,14 @@
+date: 2026-12-06T20:44:17Z
+host: Darwin arm64, Apple M4
+host cores: 10
+docker: 29.8.2 (linux/arm64)
+docker engine: OrbStack, kernel 7.2.12-orbstack-00394-gbecdd6130068, 10 CPUs, 16818991104 bytes
+corpus:
+  wordpress: 7.1.5 (en_US, it_IT)
+  sites: 50
+  files: 701094
+  php_files: 455113
+  js_files: 73745
+  uploads_tree_files: 5006
+  size_mib: 13403
+  plugins: elementor:4.4.2 wordpress-seo:29.0 contact-form-7:6.2.6 classic-editor:1.7.0 litespeed-cache:7.9.4 woocommerce:11.3.1 google-site-kit:1.193.0 akismet:5.7.2 wpforms-lite:2.0.5.3 wordfence:9.2.0 all-in-one-wp-migration:7.114 wp-mail-smtp:4.10.5 seo-by-rank-math:1.0.283 updraftplus:1.26.16 duplicate-post:4.7 

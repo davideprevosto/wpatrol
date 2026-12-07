@@ -1,0 +1,3227 @@
+{
+  "sites": [
+    {
+      "name": "bedrock",
+      "project_root": "/corpus/fixtures/bedrock",
+      "web_root": "/corpus/fixtures/bedrock/web",
+      "core_dir": "/corpus/fixtures/bedrock/web/wp",
+      "content_dir": "/corpus/fixtures/bedrock/web/app",
+      "layout": "bedrock",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/bedrock/web/wp-config.php",
+        "/corpus/fixtures/bedrock/.env"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "classic",
+      "project_root": "/corpus/fixtures/classic",
+      "web_root": "/corpus/fixtures/classic",
+      "core_dir": "/corpus/fixtures/classic",
+      "content_dir": "/corpus/fixtures/classic/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/classic/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "classic-it",
+      "project_root": "/corpus/fixtures/classic-it/public_html",
+      "web_root": "/corpus/fixtures/classic-it/public_html",
+      "core_dir": "/corpus/fixtures/classic-it/public_html",
+      "content_dir": "/corpus/fixtures/classic-it/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/fixtures/classic-it/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "hacked",
+      "project_root": "/corpus/fixtures/hacked",
+      "web_root": "/corpus/fixtures/hacked",
+      "core_dir": "/corpus/fixtures/hacked",
+      "content_dir": "/corpus/fixtures/hacked/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/hacked/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "blog",
+      "project_root": "/corpus/fixtures/home/alice/webapps/blog",
+      "web_root": "/corpus/fixtures/home/alice/webapps/blog",
+      "core_dir": "/corpus/fixtures/home/alice/webapps/blog",
+      "content_dir": "/corpus/fixtures/home/alice/webapps/blog/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/home/alice/webapps/blog/wp-config.php"
+      ],
+      "platform": "runcloud",
+      "owner": "root"
+    },
+    {
+      "name": "radicle",
+      "project_root": "/corpus/fixtures/radicle",
+      "web_root": "/corpus/fixtures/radicle/public",
+      "core_dir": "/corpus/fixtures/radicle/public/wp",
+      "content_dir": "/corpus/fixtures/radicle/public/content",
+      "layout": "radicle",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/radicle/public/wp-config.php",
+        "/corpus/fixtures/radicle/.env"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user01",
+      "project_root": "/corpus/home/user01/public_html",
+      "web_root": "/corpus/home/user01/public_html",
+      "core_dir": "/corpus/home/user01/public_html",
+      "content_dir": "/corpus/home/user01/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user01/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user02",
+      "project_root": "/corpus/home/user02/public_html",
+      "web_root": "/corpus/home/user02/public_html",
+      "core_dir": "/corpus/home/user02/public_html",
+      "content_dir": "/corpus/home/user02/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user02/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user03",
+      "project_root": "/corpus/home/user03/public_html",
+      "web_root": "/corpus/home/user03/public_html",
+      "core_dir": "/corpus/home/user03/public_html",
+      "content_dir": "/corpus/home/user03/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user03/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user04",
+      "project_root": "/corpus/home/user04/public_html",
+      "web_root": "/corpus/home/user04/public_html",
+      "core_dir": "/corpus/home/user04/public_html",
+      "content_dir": "/corpus/home/user04/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user04/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user05",
+      "project_root": "/corpus/home/user05/public_html",
+      "web_root": "/corpus/home/user05/public_html",
+      "core_dir": "/corpus/home/user05/public_html",
+      "content_dir": "/corpus/home/user05/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user05/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user06",
+      "project_root": "/corpus/home/user06/public_html",
+      "web_root": "/corpus/home/user06/public_html",
+      "core_dir": "/corpus/home/user06/public_html",
+      "content_dir": "/corpus/home/user06/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user06/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user07",
+      "project_root": "/corpus/home/user07/public_html",
+      "web_root": "/corpus/home/user07/public_html",
+      "core_dir": "/corpus/home/user07/public_html",
+      "content_dir": "/corpus/home/user07/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user07/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user08",
+      "project_root": "/corpus/home/user08/public_html",
+      "web_root": "/corpus/home/user08/public_html",
+      "core_dir": "/corpus/home/user08/public_html",
+      "content_dir": "/corpus/home/user08/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user08/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user09",
+      "project_root": "/corpus/home/user09/public_html",
+      "web_root": "/corpus/home/user09/public_html",
+      "core_dir": "/corpus/home/user09/public_html",
+      "content_dir": "/corpus/home/user09/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user09/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user10",
+      "project_root": "/corpus/home/user10/public_html",
+      "web_root": "/corpus/home/user10/public_html",
+      "core_dir": "/corpus/home/user10/public_html",
+      "content_dir": "/corpus/home/user10/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user10/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user11",
+      "project_root": "/corpus/home/user11/public_html",
+      "web_root": "/corpus/home/user11/public_html",
+      "core_dir": "/corpus/home/user11/public_html",
+      "content_dir": "/corpus/home/user11/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user11/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user12",
+      "project_root": "/corpus/home/user12/public_html",
+      "web_root": "/corpus/home/user12/public_html",
+      "core_dir": "/corpus/home/user12/public_html",
+      "content_dir": "/corpus/home/user12/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user12/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user13",
+      "project_root": "/corpus/home/user13/public_html",
+      "web_root": "/corpus/home/user13/public_html",
+      "core_dir": "/corpus/home/user13/public_html",
+      "content_dir": "/corpus/home/user13/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user13/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user14",
+      "project_root": "/corpus/home/user14/public_html",
+      "web_root": "/corpus/home/user14/public_html",
+      "core_dir": "/corpus/home/user14/public_html",
+      "content_dir": "/corpus/home/user14/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user14/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user15",
+      "project_root": "/corpus/home/user15/public_html",
+      "web_root": "/corpus/home/user15/public_html",
+      "core_dir": "/corpus/home/user15/public_html",
+      "content_dir": "/corpus/home/user15/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user15/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user16",
+      "project_root": "/corpus/home/user16/public_html",
+      "web_root": "/corpus/home/user16/public_html",
+      "core_dir": "/corpus/home/user16/public_html",
+      "content_dir": "/corpus/home/user16/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user16/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user17",
+      "project_root": "/corpus/home/user17/public_html",
+      "web_root": "/corpus/home/user17/public_html",
+      "core_dir": "/corpus/home/user17/public_html",
+      "content_dir": "/corpus/home/user17/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user17/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user18",
+      "project_root": "/corpus/home/user18/public_html",
+      "web_root": "/corpus/home/user18/public_html",
+      "core_dir": "/corpus/home/user18/public_html",
+      "content_dir": "/corpus/home/user18/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user18/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user19",
+      "project_root": "/corpus/home/user19/public_html",
+      "web_root": "/corpus/home/user19/public_html",
+      "core_dir": "/corpus/home/user19/public_html",
+      "content_dir": "/corpus/home/user19/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user19/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user20",
+      "project_root": "/corpus/home/user20/public_html",
+      "web_root": "/corpus/home/user20/public_html",
+      "core_dir": "/corpus/home/user20/public_html",
+      "content_dir": "/corpus/home/user20/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user20/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user21",
+      "project_root": "/corpus/home/user21/public_html",
+      "web_root": "/corpus/home/user21/public_html",
+      "core_dir": "/corpus/home/user21/public_html",
+      "content_dir": "/corpus/home/user21/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user21/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user22",
+      "project_root": "/corpus/home/user22/public_html",
+      "web_root": "/corpus/home/user22/public_html",
+      "core_dir": "/corpus/home/user22/public_html",
+      "content_dir": "/corpus/home/user22/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user22/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user23",
+      "project_root": "/corpus/home/user23/public_html",
+      "web_root": "/corpus/home/user23/public_html",
+      "core_dir": "/corpus/home/user23/public_html",
+      "content_dir": "/corpus/home/user23/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user23/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user24",
+      "project_root": "/corpus/home/user24/public_html",
+      "web_root": "/corpus/home/user24/public_html",
+      "core_dir": "/corpus/home/user24/public_html",
+      "content_dir": "/corpus/home/user24/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user24/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user25",
+      "project_root": "/corpus/home/user25/public_html",
+      "web_root": "/corpus/home/user25/public_html",
+      "core_dir": "/corpus/home/user25/public_html",
+      "content_dir": "/corpus/home/user25/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user25/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user26",
+      "project_root": "/corpus/home/user26/public_html",
+      "web_root": "/corpus/home/user26/public_html",
+      "core_dir": "/corpus/home/user26/public_html",
+      "content_dir": "/corpus/home/user26/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user26/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user27",
+      "project_root": "/corpus/home/user27/public_html",
+      "web_root": "/corpus/home/user27/public_html",
+      "core_dir": "/corpus/home/user27/public_html",
+      "content_dir": "/corpus/home/user27/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user27/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user28",
+      "project_root": "/corpus/home/user28/public_html",
+      "web_root": "/corpus/home/user28/public_html",
+      "core_dir": "/corpus/home/user28/public_html",
+      "content_dir": "/corpus/home/user28/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user28/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user29",
+      "project_root": "/corpus/home/user29/public_html",
+      "web_root": "/corpus/home/user29/public_html",
+      "core_dir": "/corpus/home/user29/public_html",
+      "content_dir": "/corpus/home/user29/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user29/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user30",
+      "project_root": "/corpus/home/user30/public_html",
+      "web_root": "/corpus/home/user30/public_html",
+      "core_dir": "/corpus/home/user30/public_html",
+      "content_dir": "/corpus/home/user30/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user30/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user31",
+      "project_root": "/corpus/home/user31/public_html",
+      "web_root": "/corpus/home/user31/public_html",
+      "core_dir": "/corpus/home/user31/public_html",
+      "content_dir": "/corpus/home/user31/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user31/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user32",
+      "project_root": "/corpus/home/user32/public_html",
+      "web_root": "/corpus/home/user32/public_html",
+      "core_dir": "/corpus/home/user32/public_html",
+      "content_dir": "/corpus/home/user32/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user32/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user33",
+      "project_root": "/corpus/home/user33/public_html",
+      "web_root": "/corpus/home/user33/public_html",
+      "core_dir": "/corpus/home/user33/public_html",
+      "content_dir": "/corpus/home/user33/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user33/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user34",
+      "project_root": "/corpus/home/user34/public_html",
+      "web_root": "/corpus/home/user34/public_html",
+      "core_dir": "/corpus/home/user34/public_html",
+      "content_dir": "/corpus/home/user34/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user34/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user35",
+      "project_root": "/corpus/home/user35/public_html",
+      "web_root": "/corpus/home/user35/public_html",
+      "core_dir": "/corpus/home/user35/public_html",
+      "content_dir": "/corpus/home/user35/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user35/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user36",
+      "project_root": "/corpus/home/user36/public_html",
+      "web_root": "/corpus/home/user36/public_html",
+      "core_dir": "/corpus/home/user36/public_html",
+      "content_dir": "/corpus/home/user36/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user36/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user37",
+      "project_root": "/corpus/home/user37/public_html",
+      "web_root": "/corpus/home/user37/public_html",
+      "core_dir": "/corpus/home/user37/public_html",
+      "content_dir": "/corpus/home/user37/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user37/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user38",
+      "project_root": "/corpus/home/user38/public_html",
+      "web_root": "/corpus/home/user38/public_html",
+      "core_dir": "/corpus/home/user38/public_html",
+      "content_dir": "/corpus/home/user38/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user38/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user39",
+      "project_root": "/corpus/home/user39/public_html",
+      "web_root": "/corpus/home/user39/public_html",
+      "core_dir": "/corpus/home/user39/public_html",
+      "content_dir": "/corpus/home/user39/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user39/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user40",
+      "project_root": "/corpus/home/user40/public_html",
+      "web_root": "/corpus/home/user40/public_html",
+      "core_dir": "/corpus/home/user40/public_html",
+      "content_dir": "/corpus/home/user40/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user40/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user41",
+      "project_root": "/corpus/home/user41/public_html",
+      "web_root": "/corpus/home/user41/public_html",
+      "core_dir": "/corpus/home/user41/public_html",
+      "content_dir": "/corpus/home/user41/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user41/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user42",
+      "project_root": "/corpus/home/user42/public_html",
+      "web_root": "/corpus/home/user42/public_html",
+      "core_dir": "/corpus/home/user42/public_html",
+      "content_dir": "/corpus/home/user42/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user42/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user43",
+      "project_root": "/corpus/home/user43/public_html",
+      "web_root": "/corpus/home/user43/public_html",
+      "core_dir": "/corpus/home/user43/public_html",
+      "content_dir": "/corpus/home/user43/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user43/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user44",
+      "project_root": "/corpus/home/user44/public_html",
+      "web_root": "/corpus/home/user44/public_html",
+      "core_dir": "/corpus/home/user44/public_html",
+      "content_dir": "/corpus/home/user44/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user44/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/load.php",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/css/class-wp-cache-helper.php",
+      "message": "PHP file not part of WordPress found in a core directory",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/js/jquery/jquery.min.js",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-admin/about.php",
+      "message": "core file is missing",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-xmlrpc-lite.php",
+      "message": "PHP file not part of WordPress found in the core root",
+      "category": "compromise"
+    }
+  ],
+  "checks": [
+    "core-integrity",
+    "uploads-php",
+    "content-malware",
+    "plugin-integrity",
+    "outdated",
+    "sensitive-files",
+    "permissions",
+    "hardening",
+    "admin-users",
+    "database",
+    "db-health"
+  ],
+  "excluded": [
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/bedrock/web",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/classic",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/hacked",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/radicle/public",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user01/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user02/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user03/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user04/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user05/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user06/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user07/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user08/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user09/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user10/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user11/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user12/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user13/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user14/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user15/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user16/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user17/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user18/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user19/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user20/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user21/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user22/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user23/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user24/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user25/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user26/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user27/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user28/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user29/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user30/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user31/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user32/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user33/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user34/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user35/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user36/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user37/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user38/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user39/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user40/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user41/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user42/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user43/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "uploads-php",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "content-malware",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "outdated",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "sensitive-files",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "permissions",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "hardening",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user44/public_html",
+      "reason": "benchmark (b)"
+    }
+  ],
+  "level": 5
+}

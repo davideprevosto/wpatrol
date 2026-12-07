@@ -1,0 +1,37 @@
+# Benchmark configuration (c): the hot checks of (a) and (b) together:
+# core-integrity, uploads-php, content-malware.
+# Every other check is excluded on every site with skip: /corpus, a
+# directory above every site, matches them all (internal/checks/skip.go).
+server_name: bench
+level: max
+state_dir: /state/run
+discovery:
+  roots: [/corpus]
+notify:
+  update_check: false
+  summary: off
+skip:
+  - check: plugin-integrity
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: outdated
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: sensitive-files
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: permissions
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: hardening
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: admin-users
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: database
+    sites: [/corpus]
+    reason: benchmark (c)
+  - check: db-health
+    sites: [/corpus]
+    reason: benchmark (c)

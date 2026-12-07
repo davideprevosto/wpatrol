@@ -1,0 +1,40 @@
+# Benchmark of the Go binary and of the Rust prototype (ADR 0005).
+# Paths are relative to this file. run-go.sh copies the corpus built by
+# corpus.sh into the "corpus" volume, so that it is read from the Linux file
+# system of the Docker VM and not through the host's file sharing.
+name: wpatrol-bench
+
+x-common: &common
+  image: wpatrol-bench:latest
+  working_dir: /bench
+  volumes:
+    - corpus:/corpus:ro
+    - state:/state
+    - ..:/bench
+
+services:
+  # Timed runs: no network (the core checksums come from a local mirror,
+  # see bench.sh), privileged to drop the page cache.
+  bench:
+    <<: *common
+    build:
+      context: ../../..
+      dockerfile: rust/bench/docker/Dockerfile
+    network_mode: none
+    privileged: true
+
+  # Warm-up with network: fills wpatrol's state and the checksum mirror.
+  warmup:
+    <<: *common
+
+  # Copies the corpus built by corpus.sh into the volume.
+  loader:
+    image: wpatrol-bench:latest
+    network_mode: none
+    volumes:
+      - corpus:/corpus
+      - ../corpus:/src:ro
+
+volumes:
+  corpus:
+  state:

@@ -1,0 +1,2773 @@
+{
+  "sites": [
+    {
+      "name": "bedrock",
+      "project_root": "/corpus/fixtures/bedrock",
+      "web_root": "/corpus/fixtures/bedrock/web",
+      "core_dir": "/corpus/fixtures/bedrock/web/wp",
+      "content_dir": "/corpus/fixtures/bedrock/web/app",
+      "layout": "bedrock",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/bedrock/web/wp-config.php",
+        "/corpus/fixtures/bedrock/.env"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "classic",
+      "project_root": "/corpus/fixtures/classic",
+      "web_root": "/corpus/fixtures/classic",
+      "core_dir": "/corpus/fixtures/classic",
+      "content_dir": "/corpus/fixtures/classic/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/classic/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "classic-it",
+      "project_root": "/corpus/fixtures/classic-it/public_html",
+      "web_root": "/corpus/fixtures/classic-it/public_html",
+      "core_dir": "/corpus/fixtures/classic-it/public_html",
+      "content_dir": "/corpus/fixtures/classic-it/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/fixtures/classic-it/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "hacked",
+      "project_root": "/corpus/fixtures/hacked",
+      "web_root": "/corpus/fixtures/hacked",
+      "core_dir": "/corpus/fixtures/hacked",
+      "content_dir": "/corpus/fixtures/hacked/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/hacked/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "blog",
+      "project_root": "/corpus/fixtures/home/alice/webapps/blog",
+      "web_root": "/corpus/fixtures/home/alice/webapps/blog",
+      "core_dir": "/corpus/fixtures/home/alice/webapps/blog",
+      "content_dir": "/corpus/fixtures/home/alice/webapps/blog/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/home/alice/webapps/blog/wp-config.php"
+      ],
+      "platform": "runcloud",
+      "owner": "root"
+    },
+    {
+      "name": "radicle",
+      "project_root": "/corpus/fixtures/radicle",
+      "web_root": "/corpus/fixtures/radicle/public",
+      "core_dir": "/corpus/fixtures/radicle/public/wp",
+      "content_dir": "/corpus/fixtures/radicle/public/content",
+      "layout": "radicle",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/fixtures/radicle/public/wp-config.php",
+        "/corpus/fixtures/radicle/.env"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user01",
+      "project_root": "/corpus/home/user01/public_html",
+      "web_root": "/corpus/home/user01/public_html",
+      "core_dir": "/corpus/home/user01/public_html",
+      "content_dir": "/corpus/home/user01/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user01/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user02",
+      "project_root": "/corpus/home/user02/public_html",
+      "web_root": "/corpus/home/user02/public_html",
+      "core_dir": "/corpus/home/user02/public_html",
+      "content_dir": "/corpus/home/user02/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user02/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user03",
+      "project_root": "/corpus/home/user03/public_html",
+      "web_root": "/corpus/home/user03/public_html",
+      "core_dir": "/corpus/home/user03/public_html",
+      "content_dir": "/corpus/home/user03/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user03/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user04",
+      "project_root": "/corpus/home/user04/public_html",
+      "web_root": "/corpus/home/user04/public_html",
+      "core_dir": "/corpus/home/user04/public_html",
+      "content_dir": "/corpus/home/user04/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user04/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user05",
+      "project_root": "/corpus/home/user05/public_html",
+      "web_root": "/corpus/home/user05/public_html",
+      "core_dir": "/corpus/home/user05/public_html",
+      "content_dir": "/corpus/home/user05/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user05/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user06",
+      "project_root": "/corpus/home/user06/public_html",
+      "web_root": "/corpus/home/user06/public_html",
+      "core_dir": "/corpus/home/user06/public_html",
+      "content_dir": "/corpus/home/user06/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user06/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user07",
+      "project_root": "/corpus/home/user07/public_html",
+      "web_root": "/corpus/home/user07/public_html",
+      "core_dir": "/corpus/home/user07/public_html",
+      "content_dir": "/corpus/home/user07/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user07/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user08",
+      "project_root": "/corpus/home/user08/public_html",
+      "web_root": "/corpus/home/user08/public_html",
+      "core_dir": "/corpus/home/user08/public_html",
+      "content_dir": "/corpus/home/user08/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user08/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user09",
+      "project_root": "/corpus/home/user09/public_html",
+      "web_root": "/corpus/home/user09/public_html",
+      "core_dir": "/corpus/home/user09/public_html",
+      "content_dir": "/corpus/home/user09/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user09/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user10",
+      "project_root": "/corpus/home/user10/public_html",
+      "web_root": "/corpus/home/user10/public_html",
+      "core_dir": "/corpus/home/user10/public_html",
+      "content_dir": "/corpus/home/user10/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user10/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user11",
+      "project_root": "/corpus/home/user11/public_html",
+      "web_root": "/corpus/home/user11/public_html",
+      "core_dir": "/corpus/home/user11/public_html",
+      "content_dir": "/corpus/home/user11/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user11/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user12",
+      "project_root": "/corpus/home/user12/public_html",
+      "web_root": "/corpus/home/user12/public_html",
+      "core_dir": "/corpus/home/user12/public_html",
+      "content_dir": "/corpus/home/user12/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user12/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user13",
+      "project_root": "/corpus/home/user13/public_html",
+      "web_root": "/corpus/home/user13/public_html",
+      "core_dir": "/corpus/home/user13/public_html",
+      "content_dir": "/corpus/home/user13/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user13/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user14",
+      "project_root": "/corpus/home/user14/public_html",
+      "web_root": "/corpus/home/user14/public_html",
+      "core_dir": "/corpus/home/user14/public_html",
+      "content_dir": "/corpus/home/user14/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user14/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user15",
+      "project_root": "/corpus/home/user15/public_html",
+      "web_root": "/corpus/home/user15/public_html",
+      "core_dir": "/corpus/home/user15/public_html",
+      "content_dir": "/corpus/home/user15/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user15/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user16",
+      "project_root": "/corpus/home/user16/public_html",
+      "web_root": "/corpus/home/user16/public_html",
+      "core_dir": "/corpus/home/user16/public_html",
+      "content_dir": "/corpus/home/user16/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user16/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user17",
+      "project_root": "/corpus/home/user17/public_html",
+      "web_root": "/corpus/home/user17/public_html",
+      "core_dir": "/corpus/home/user17/public_html",
+      "content_dir": "/corpus/home/user17/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user17/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user18",
+      "project_root": "/corpus/home/user18/public_html",
+      "web_root": "/corpus/home/user18/public_html",
+      "core_dir": "/corpus/home/user18/public_html",
+      "content_dir": "/corpus/home/user18/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user18/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user19",
+      "project_root": "/corpus/home/user19/public_html",
+      "web_root": "/corpus/home/user19/public_html",
+      "core_dir": "/corpus/home/user19/public_html",
+      "content_dir": "/corpus/home/user19/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user19/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user20",
+      "project_root": "/corpus/home/user20/public_html",
+      "web_root": "/corpus/home/user20/public_html",
+      "core_dir": "/corpus/home/user20/public_html",
+      "content_dir": "/corpus/home/user20/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user20/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user21",
+      "project_root": "/corpus/home/user21/public_html",
+      "web_root": "/corpus/home/user21/public_html",
+      "core_dir": "/corpus/home/user21/public_html",
+      "content_dir": "/corpus/home/user21/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user21/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user22",
+      "project_root": "/corpus/home/user22/public_html",
+      "web_root": "/corpus/home/user22/public_html",
+      "core_dir": "/corpus/home/user22/public_html",
+      "content_dir": "/corpus/home/user22/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user22/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user23",
+      "project_root": "/corpus/home/user23/public_html",
+      "web_root": "/corpus/home/user23/public_html",
+      "core_dir": "/corpus/home/user23/public_html",
+      "content_dir": "/corpus/home/user23/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user23/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user24",
+      "project_root": "/corpus/home/user24/public_html",
+      "web_root": "/corpus/home/user24/public_html",
+      "core_dir": "/corpus/home/user24/public_html",
+      "content_dir": "/corpus/home/user24/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user24/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user25",
+      "project_root": "/corpus/home/user25/public_html",
+      "web_root": "/corpus/home/user25/public_html",
+      "core_dir": "/corpus/home/user25/public_html",
+      "content_dir": "/corpus/home/user25/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user25/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user26",
+      "project_root": "/corpus/home/user26/public_html",
+      "web_root": "/corpus/home/user26/public_html",
+      "core_dir": "/corpus/home/user26/public_html",
+      "content_dir": "/corpus/home/user26/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user26/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user27",
+      "project_root": "/corpus/home/user27/public_html",
+      "web_root": "/corpus/home/user27/public_html",
+      "core_dir": "/corpus/home/user27/public_html",
+      "content_dir": "/corpus/home/user27/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user27/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user28",
+      "project_root": "/corpus/home/user28/public_html",
+      "web_root": "/corpus/home/user28/public_html",
+      "core_dir": "/corpus/home/user28/public_html",
+      "content_dir": "/corpus/home/user28/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user28/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user29",
+      "project_root": "/corpus/home/user29/public_html",
+      "web_root": "/corpus/home/user29/public_html",
+      "core_dir": "/corpus/home/user29/public_html",
+      "content_dir": "/corpus/home/user29/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user29/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user30",
+      "project_root": "/corpus/home/user30/public_html",
+      "web_root": "/corpus/home/user30/public_html",
+      "core_dir": "/corpus/home/user30/public_html",
+      "content_dir": "/corpus/home/user30/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user30/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user31",
+      "project_root": "/corpus/home/user31/public_html",
+      "web_root": "/corpus/home/user31/public_html",
+      "core_dir": "/corpus/home/user31/public_html",
+      "content_dir": "/corpus/home/user31/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user31/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user32",
+      "project_root": "/corpus/home/user32/public_html",
+      "web_root": "/corpus/home/user32/public_html",
+      "core_dir": "/corpus/home/user32/public_html",
+      "content_dir": "/corpus/home/user32/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user32/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user33",
+      "project_root": "/corpus/home/user33/public_html",
+      "web_root": "/corpus/home/user33/public_html",
+      "core_dir": "/corpus/home/user33/public_html",
+      "content_dir": "/corpus/home/user33/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user33/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user34",
+      "project_root": "/corpus/home/user34/public_html",
+      "web_root": "/corpus/home/user34/public_html",
+      "core_dir": "/corpus/home/user34/public_html",
+      "content_dir": "/corpus/home/user34/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user34/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user35",
+      "project_root": "/corpus/home/user35/public_html",
+      "web_root": "/corpus/home/user35/public_html",
+      "core_dir": "/corpus/home/user35/public_html",
+      "content_dir": "/corpus/home/user35/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user35/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user36",
+      "project_root": "/corpus/home/user36/public_html",
+      "web_root": "/corpus/home/user36/public_html",
+      "core_dir": "/corpus/home/user36/public_html",
+      "content_dir": "/corpus/home/user36/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user36/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user37",
+      "project_root": "/corpus/home/user37/public_html",
+      "web_root": "/corpus/home/user37/public_html",
+      "core_dir": "/corpus/home/user37/public_html",
+      "content_dir": "/corpus/home/user37/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user37/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user38",
+      "project_root": "/corpus/home/user38/public_html",
+      "web_root": "/corpus/home/user38/public_html",
+      "core_dir": "/corpus/home/user38/public_html",
+      "content_dir": "/corpus/home/user38/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user38/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user39",
+      "project_root": "/corpus/home/user39/public_html",
+      "web_root": "/corpus/home/user39/public_html",
+      "core_dir": "/corpus/home/user39/public_html",
+      "content_dir": "/corpus/home/user39/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user39/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user40",
+      "project_root": "/corpus/home/user40/public_html",
+      "web_root": "/corpus/home/user40/public_html",
+      "core_dir": "/corpus/home/user40/public_html",
+      "content_dir": "/corpus/home/user40/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user40/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user41",
+      "project_root": "/corpus/home/user41/public_html",
+      "web_root": "/corpus/home/user41/public_html",
+      "core_dir": "/corpus/home/user41/public_html",
+      "content_dir": "/corpus/home/user41/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user41/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user42",
+      "project_root": "/corpus/home/user42/public_html",
+      "web_root": "/corpus/home/user42/public_html",
+      "core_dir": "/corpus/home/user42/public_html",
+      "content_dir": "/corpus/home/user42/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user42/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user43",
+      "project_root": "/corpus/home/user43/public_html",
+      "web_root": "/corpus/home/user43/public_html",
+      "core_dir": "/corpus/home/user43/public_html",
+      "content_dir": "/corpus/home/user43/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "config_files": [
+        "/corpus/home/user43/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    },
+    {
+      "name": "user44",
+      "project_root": "/corpus/home/user44/public_html",
+      "web_root": "/corpus/home/user44/public_html",
+      "core_dir": "/corpus/home/user44/public_html",
+      "content_dir": "/corpus/home/user44/public_html/wp-content",
+      "layout": "classic",
+      "version": "7.1.5",
+      "locale": "it_IT",
+      "config_files": [
+        "/corpus/home/user44/public_html/wp-config.php"
+      ],
+      "owner": "root"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-content/uploads/2026/11/favicon_8f2a.ico",
+      "message": "PHP code hidden in a file with a non-PHP extension",
+      "category": "compromise"
+    },
+    {
+      "severity": "critical",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/load.php",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "category": "compromise"
+    },
+    {
+      "severity": "critical",
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-content/uploads/2021/08/favicon_3c9e.ico",
+      "message": "PHP code hidden in a file with a non-PHP extension",
+      "category": "compromise"
+    },
+    {
+      "severity": "critical",
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-content/uploads/2025/01/thumb.gif",
+      "message": "PHP code hidden in a file with a non-PHP extension",
+      "category": "compromise"
+    },
+    {
+      "severity": "critical",
+      "check": "content-malware",
+      "site": "/corpus/home/user07/public_html",
+      "path": "/corpus/home/user07/public_html/wp-content/plugins/contact-form-7/class-loader-cache.php",
+      "message": "malware signature: code decoded and executed with eval/assert",
+      "category": "compromise"
+    },
+    {
+      "severity": "critical",
+      "check": "content-malware",
+      "site": "/corpus/home/user23/public_html",
+      "path": "/corpus/home/user23/public_html/wp-content/plugins/all-in-one-wp-migration/wpatrol-bench-helper.js",
+      "message": "malware signature: obfuscated JavaScript executed with eval (eval of atob, unescape, fromCharCode)",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-content/uploads/2026/11/wp-update.php",
+      "message": "PHP file in the uploads directory",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/css/class-wp-cache-helper.php",
+      "message": "PHP file not part of WordPress found in a core directory",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-includes/js/jquery/jquery.min.js",
+      "message": "core file differs from the official WordPress 7.1.5 release",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-content/uploads/2019/04/wp-cache.php",
+      "message": "PHP file in the uploads directory",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-content/uploads/2024/06/.htaccess",
+      "message": ".htaccess in uploads makes the web server execute PHP",
+      "category": "compromise"
+    },
+    {
+      "severity": "high",
+      "check": "plugin-integrity",
+      "site": "/corpus/home/user07/public_html",
+      "path": "/corpus/home/user07/public_html/wp-content/plugins/contact-form-7/class-loader-cache.php",
+      "message": "plugin \"Contact Form 7\" 6.2.6: PHP file not in the official release on wordpress.org",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/bedrock/web",
+      "path": "/corpus/fixtures/bedrock/.env",
+      "message": ".env (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/bedrock/.env (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/bedrock/web",
+      "path": "/corpus/fixtures/bedrock/web/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/bedrock/web/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic",
+      "path": "/corpus/fixtures/classic/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/classic/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "path": "/corpus/fixtures/classic-it/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/classic-it/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-admin/about.php",
+      "message": "core file is missing",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/hacked/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "uploads-php",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-content/uploads/2026/11/image.php.jpg",
+      "message": "file name hides a PHP extension",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "core-integrity",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-xmlrpc-lite.php",
+      "message": "PHP file not part of WordPress found in the core root",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "path": "/corpus/fixtures/home/alice/webapps/blog/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/home/alice/webapps/blog/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/radicle/public",
+      "path": "/corpus/fixtures/radicle/.env",
+      "message": ".env (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/radicle/.env (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/fixtures/radicle/public",
+      "path": "/corpus/fixtures/radicle/public/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/fixtures/radicle/public/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user01/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "uploads-php",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-content/uploads/2023/02/invoice.php.jpg",
+      "message": "file name hides a PHP extension",
+      "category": "compromise"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user02/public_html",
+      "path": "/corpus/home/user02/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user02/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user03/public_html",
+      "path": "/corpus/home/user03/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user03/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user04/public_html",
+      "path": "/corpus/home/user04/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user04/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user05/public_html",
+      "path": "/corpus/home/user05/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user05/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user06/public_html",
+      "path": "/corpus/home/user06/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user06/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user07/public_html",
+      "path": "/corpus/home/user07/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user07/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user08/public_html",
+      "path": "/corpus/home/user08/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user08/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user09/public_html",
+      "path": "/corpus/home/user09/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user09/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user10/public_html",
+      "path": "/corpus/home/user10/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user10/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user11/public_html",
+      "path": "/corpus/home/user11/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user11/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user12/public_html",
+      "path": "/corpus/home/user12/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user12/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user13/public_html",
+      "path": "/corpus/home/user13/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user13/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user14/public_html",
+      "path": "/corpus/home/user14/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user14/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user15/public_html",
+      "path": "/corpus/home/user15/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user15/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user16/public_html",
+      "path": "/corpus/home/user16/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user16/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user17/public_html",
+      "path": "/corpus/home/user17/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user17/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user18/public_html",
+      "path": "/corpus/home/user18/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user18/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user19/public_html",
+      "path": "/corpus/home/user19/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user19/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user20/public_html",
+      "path": "/corpus/home/user20/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user20/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user21/public_html",
+      "path": "/corpus/home/user21/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user21/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user22/public_html",
+      "path": "/corpus/home/user22/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user22/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user23/public_html",
+      "path": "/corpus/home/user23/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user23/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user24/public_html",
+      "path": "/corpus/home/user24/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user24/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user25/public_html",
+      "path": "/corpus/home/user25/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user25/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user26/public_html",
+      "path": "/corpus/home/user26/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user26/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user27/public_html",
+      "path": "/corpus/home/user27/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user27/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user28/public_html",
+      "path": "/corpus/home/user28/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user28/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user29/public_html",
+      "path": "/corpus/home/user29/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user29/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user30/public_html",
+      "path": "/corpus/home/user30/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user30/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user31/public_html",
+      "path": "/corpus/home/user31/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user31/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user32/public_html",
+      "path": "/corpus/home/user32/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user32/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user33/public_html",
+      "path": "/corpus/home/user33/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user33/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user34/public_html",
+      "path": "/corpus/home/user34/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user34/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user35/public_html",
+      "path": "/corpus/home/user35/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user35/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user36/public_html",
+      "path": "/corpus/home/user36/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user36/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user37/public_html",
+      "path": "/corpus/home/user37/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user37/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user38/public_html",
+      "path": "/corpus/home/user38/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user38/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user39/public_html",
+      "path": "/corpus/home/user39/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user39/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user40/public_html",
+      "path": "/corpus/home/user40/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user40/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user41/public_html",
+      "path": "/corpus/home/user41/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user41/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user42/public_html",
+      "path": "/corpus/home/user42/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user42/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user43/public_html",
+      "path": "/corpus/home/user43/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user43/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "medium",
+      "check": "permissions",
+      "site": "/corpus/home/user44/public_html",
+      "path": "/corpus/home/user44/public_html/wp-config.php",
+      "message": "wp-config.php (permissions 0644) can be read by every user of the server: it holds the database password. Fix: chmod 640 /corpus/home/user44/public_html/wp-config.php (600 if the web server reads it as the same user)",
+      "category": "exposure"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/bedrock/web",
+      "path": "/corpus/fixtures/bedrock/web",
+      "message": "runs as system user root like 49 other site(s) (blog, classic, classic-it, hacked, radicle, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/fixtures/bedrock/web",
+      "path": "/corpus/fixtures/bedrock/web/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic",
+      "path": "/corpus/fixtures/classic",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic-it, hacked, radicle, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/fixtures/classic",
+      "path": "/corpus/fixtures/classic/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "path": "/corpus/fixtures/classic-it/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, hacked, radicle, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "path": "/corpus/fixtures/classic-it/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, radicle, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/fixtures/hacked",
+      "path": "/corpus/fixtures/hacked/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "path": "/corpus/fixtures/home/alice/webapps/blog",
+      "message": "runs as system user root like 49 other site(s) (bedrock, classic, classic-it, hacked, radicle, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "path": "/corpus/fixtures/home/alice/webapps/blog/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/fixtures/radicle/public",
+      "path": "/corpus/fixtures/radicle/public",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user01/public_html",
+      "path": "/corpus/home/user01/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user02/public_html",
+      "path": "/corpus/home/user02/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user02/public_html",
+      "path": "/corpus/home/user02/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user03/public_html",
+      "path": "/corpus/home/user03/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user03/public_html",
+      "path": "/corpus/home/user03/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user04/public_html",
+      "path": "/corpus/home/user04/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user04/public_html",
+      "path": "/corpus/home/user04/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user05/public_html",
+      "path": "/corpus/home/user05/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user05/public_html",
+      "path": "/corpus/home/user05/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user06/public_html",
+      "path": "/corpus/home/user06/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user06/public_html",
+      "path": "/corpus/home/user06/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user07/public_html",
+      "path": "/corpus/home/user07/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user07/public_html",
+      "path": "/corpus/home/user07/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user08/public_html",
+      "path": "/corpus/home/user08/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user08/public_html",
+      "path": "/corpus/home/user08/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user09/public_html",
+      "path": "/corpus/home/user09/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user09/public_html",
+      "path": "/corpus/home/user09/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user10/public_html",
+      "path": "/corpus/home/user10/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user10/public_html",
+      "path": "/corpus/home/user10/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user11/public_html",
+      "path": "/corpus/home/user11/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user11/public_html",
+      "path": "/corpus/home/user11/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user12/public_html",
+      "path": "/corpus/home/user12/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user12/public_html",
+      "path": "/corpus/home/user12/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user13/public_html",
+      "path": "/corpus/home/user13/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user13/public_html",
+      "path": "/corpus/home/user13/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user14/public_html",
+      "path": "/corpus/home/user14/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user14/public_html",
+      "path": "/corpus/home/user14/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user15/public_html",
+      "path": "/corpus/home/user15/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user15/public_html",
+      "path": "/corpus/home/user15/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user16/public_html",
+      "path": "/corpus/home/user16/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user16/public_html",
+      "path": "/corpus/home/user16/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user17/public_html",
+      "path": "/corpus/home/user17/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user17/public_html",
+      "path": "/corpus/home/user17/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user18/public_html",
+      "path": "/corpus/home/user18/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user18/public_html",
+      "path": "/corpus/home/user18/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user19/public_html",
+      "path": "/corpus/home/user19/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user19/public_html",
+      "path": "/corpus/home/user19/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user20/public_html",
+      "path": "/corpus/home/user20/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user20/public_html",
+      "path": "/corpus/home/user20/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user21/public_html",
+      "path": "/corpus/home/user21/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user21/public_html",
+      "path": "/corpus/home/user21/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user22/public_html",
+      "path": "/corpus/home/user22/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user22/public_html",
+      "path": "/corpus/home/user22/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user23/public_html",
+      "path": "/corpus/home/user23/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user23/public_html",
+      "path": "/corpus/home/user23/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user24/public_html",
+      "path": "/corpus/home/user24/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user24/public_html",
+      "path": "/corpus/home/user24/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user25/public_html",
+      "path": "/corpus/home/user25/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user25/public_html",
+      "path": "/corpus/home/user25/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user26/public_html",
+      "path": "/corpus/home/user26/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user26/public_html",
+      "path": "/corpus/home/user26/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user27/public_html",
+      "path": "/corpus/home/user27/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user27/public_html",
+      "path": "/corpus/home/user27/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user28/public_html",
+      "path": "/corpus/home/user28/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user28/public_html",
+      "path": "/corpus/home/user28/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user29/public_html",
+      "path": "/corpus/home/user29/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user29/public_html",
+      "path": "/corpus/home/user29/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user30/public_html",
+      "path": "/corpus/home/user30/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user30/public_html",
+      "path": "/corpus/home/user30/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user31/public_html",
+      "path": "/corpus/home/user31/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user31/public_html",
+      "path": "/corpus/home/user31/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user32/public_html",
+      "path": "/corpus/home/user32/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user32/public_html",
+      "path": "/corpus/home/user32/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user33/public_html",
+      "path": "/corpus/home/user33/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user33/public_html",
+      "path": "/corpus/home/user33/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user34/public_html",
+      "path": "/corpus/home/user34/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user34/public_html",
+      "path": "/corpus/home/user34/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user35/public_html",
+      "path": "/corpus/home/user35/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user35/public_html",
+      "path": "/corpus/home/user35/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user36/public_html",
+      "path": "/corpus/home/user36/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user36/public_html",
+      "path": "/corpus/home/user36/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user37/public_html",
+      "path": "/corpus/home/user37/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user37/public_html",
+      "path": "/corpus/home/user37/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user38/public_html",
+      "path": "/corpus/home/user38/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user38/public_html",
+      "path": "/corpus/home/user38/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user39/public_html",
+      "path": "/corpus/home/user39/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user39/public_html",
+      "path": "/corpus/home/user39/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user40/public_html",
+      "path": "/corpus/home/user40/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user40/public_html",
+      "path": "/corpus/home/user40/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user41/public_html",
+      "path": "/corpus/home/user41/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user41/public_html",
+      "path": "/corpus/home/user41/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user42/public_html",
+      "path": "/corpus/home/user42/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user42/public_html",
+      "path": "/corpus/home/user42/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user43/public_html",
+      "path": "/corpus/home/user43/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user43/public_html",
+      "path": "/corpus/home/user43/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "permissions",
+      "site": "/corpus/home/user44/public_html",
+      "path": "/corpus/home/user44/public_html",
+      "message": "runs as system user root like 49 other site(s) (bedrock, blog, classic, classic-it, hacked, and 44 more): a compromise of one exposes the others. Give each site its own user if they belong to different customers or purposes",
+      "category": "hygiene"
+    },
+    {
+      "severity": "low",
+      "check": "hardening",
+      "site": "/corpus/home/user44/public_html",
+      "path": "/corpus/home/user44/public_html/wp-config.php",
+      "message": "DISALLOW_FILE_EDIT is not set: whoever gets an administrator account can write PHP code from the theme and plugin editor of the dashboard. Add define('DISALLOW_FILE_EDIT', true)",
+      "category": "hygiene"
+    }
+  ],
+  "errors": [
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/bedrock/web",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/bedrock/web",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/bedrock/web",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/classic",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/classic",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/classic",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/classic-it/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/hacked",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/hacked",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/hacked",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/home/alice/webapps/blog",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/fixtures/radicle/public",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/fixtures/radicle/public",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/fixtures/radicle/public",
+      "message": "cannot connect to the database at 127.0.0.1:3306: dial tcp 127.0.0.1:3306: connect: connection refused"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user01/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user01/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user01/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user02/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user02/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user02/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user03/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user03/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user03/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user04/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user04/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user04/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user05/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user05/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user05/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user06/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user06/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user06/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user07/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user07/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user07/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user08/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user08/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user08/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user09/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user09/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user09/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user10/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user10/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user10/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user11/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user11/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user11/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user12/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user12/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user12/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user13/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user13/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user13/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user14/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user14/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user14/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user15/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user15/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user15/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user16/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user16/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user16/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user17/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user17/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user17/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user18/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user18/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user18/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user19/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user19/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user19/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user20/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user20/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user20/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user21/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user21/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user21/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user22/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user22/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user22/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user23/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user23/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user23/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user24/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user24/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user24/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user25/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user25/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user25/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user26/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user26/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user26/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user27/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user27/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user27/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user28/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user28/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user28/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user29/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user29/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user29/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user30/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user30/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user30/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user31/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user31/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user31/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user32/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user32/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user32/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user33/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user33/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user33/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user34/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user34/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user34/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user35/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user35/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user35/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user36/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user36/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user36/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user37/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user37/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user37/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user38/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user38/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user38/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user39/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user39/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user39/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user40/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user40/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user40/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user41/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user41/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user41/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user42/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user42/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user42/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user43/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user43/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user43/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "admin-users",
+      "site": "/corpus/home/user44/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "database",
+      "site": "/corpus/home/user44/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    },
+    {
+      "check": "db-health",
+      "site": "/corpus/home/user44/public_html",
+      "message": "database settings: DB_NAME not found in the configuration"
+    }
+  ],
+  "checks": [
+    "core-integrity",
+    "uploads-php",
+    "content-malware",
+    "plugin-integrity",
+    "outdated",
+    "sensitive-files",
+    "permissions",
+    "hardening",
+    "admin-users",
+    "database",
+    "db-health"
+  ],
+  "level": 5
+}
