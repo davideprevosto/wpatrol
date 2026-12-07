@@ -15,6 +15,12 @@
 # RUNS, CONFIGS and MODES are passed to docker/bench.sh for shorter runs.
 set -eu
 
+# On macOS the runs take more than an hour: the host must not sleep, or the
+# Docker VM stops and the times include the sleep.
+if [ -z "${BENCH_AWAKE:-}" ] && command -v caffeinate >/dev/null 2>&1; then
+	exec caffeinate -ims env BENCH_AWAKE=1 sh "$0" "$@"
+fi
+
 cd "$(dirname "$0")/../.."
 COMPOSE="docker compose -f rust/bench/docker/compose.yaml"
 OUT=rust/bench/results/go
