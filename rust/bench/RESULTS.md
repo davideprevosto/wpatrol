@@ -219,3 +219,25 @@ warm-up scan made with network.
   installed on the host), with `VERSION=bench`.
 - A first full run was discarded: the Mac went to sleep during (c) and
   stopped the VM. `run-go.sh` now runs under `caffeinate` on macOS.
+
+## Rust prototype (issue #61)
+
+`proto/` holds the prototype, `proto/README.md` how it reproduces Go's
+work (concurrency, file selection, per-file work, the translation of every
+regular expression) and its deviations. `sh rust/bench/proto/build.sh`
+builds it; `sh rust/bench/compare.sh` runs it on (a), (b), (c) and compares
+its findings with Go's (`results/rust/findings-*.json` against
+`results/go/findings-*.json`):
+
+```
+a-malware: Go 10 findings, 0 errors; Rust 10 findings, 0 errors: identical
+b-core: Go 5 findings, 0 errors; Rust 5 findings, 0 errors: identical
+c-hot: Go 15 findings, 0 errors; Rust 15 findings, 0 errors: identical
+```
+
+The files content-malware reads were also compared one by one with the
+per-file cache Go writes: the same 420,004 files, the same result for each.
+
+Go runs the hot checks on one goroutine (sites, checks and files one after
+the other); so does the prototype. The timed comparison is issue #62; the
+single sanity runs are in `proto/README.md`.
