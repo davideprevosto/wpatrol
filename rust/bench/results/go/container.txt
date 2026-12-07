@@ -1,0 +1,6 @@
+kernel: Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64
+cpus: 10
+memory: 15.7 GiB
+os: Debian GNU/Linux 13 (trixie)
+hyperfine: hyperfine 1.19.0
+binary: wpatrol bench (commit none, built 2026-12-06T17:54:30Z, linux/arm64)
